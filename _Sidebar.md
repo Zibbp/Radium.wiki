@@ -7,7 +7,7 @@
 * Video -> HLS
 
 ## [Chat](https://github.com/Zibbp/Radium/wiki/Chat)
-* Commands
+* [Commands](https://github.com/Zibbp/Radium/wiki/Chat-Commands)
 
 ## [Advanced Usage](https://github.com/Zibbp/Radium/wiki/Advanced-Usage)
 * Custom emotes
