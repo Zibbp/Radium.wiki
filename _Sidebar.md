@@ -1,11 +1,11 @@
-Home
+## [Home](https://github.com/Zibbp/Radium/wiki)
 
-Getting Started
+## [Getting Started](https://github.com/Zibbp/Radium/wiki/Getting-Started)
 
-Generating HLS stream
+## [Generating HLS media](https://github.com/Zibbp/Radium/wiki/HLS)
 
 * RTMP -> HLS
 * Video -> HLS
 
-Advanced Usage
+## [Advanced Usage](https://github.com/Zibbp/Radium/wiki/Advanced-Usage)
 * Custom emotes
