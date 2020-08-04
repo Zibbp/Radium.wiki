@@ -1,5 +1,9 @@
 **Utilizing ffmpeg, any video file and be converted into HLS media.**
 
+Q: *Why use ffmpeg and convert HLS and not stream?*
+
+A: Higher quality, subtitle support, no need to setup the streaming container. 
+
 Below is an example script of converting an MKV file to HLS files. This script **only converts into the original video's resolution** and not lower qualities. If you would like to convert to more qualities, making use of the adaptive bitrate, I would suggest looking into this article and it's script.
 * [https://docs.peer5.com/guides/production-ready-hls-vod/](https://docs.peer5.com/guides/production-ready-hls-vod/)
 * [https://gist.github.com/mrbar42/ae111731906f958b396f30906004b3fa](https://gist.github.com/mrbar42/ae111731906f958b396f30906004b3fa)
@@ -8,10 +12,10 @@ First we need to find the audio and video tracks in our MKV, this can be accompl
 ```bash
 ffprobe -hide_banner FILE.mkv
 ```
-The command will spit out all the tracks in the MKV file, we need the audio and video tracks, find their numbers and remember those.
+The command will spit out all the tracks in the MKV file. Locate the audio and video tracks, find their numbers., and note them.
 ![ffprobe](https://i.imgur.com/UyUFFTy.png)
 
-Now that the audio and video tracks are known, we are ready to convert.
+Now that the audio and video tracks are known, we can convert to HLS.
 ```bash
 ffmpeg -i INPUT.mkv -s 1920x1080 -map 0:1 -c:a aac -ar 48000 -b:a 128k -ac 2 -map 0:0 -hls_time 5 -hls_list_size 0 -f hls OUTPUT_DIR/output.m3u8  
 ```
@@ -25,7 +29,7 @@ ffmpeg -i INPUT.mkv -s 1920x1080 -map 0:1 -c:a aac -ar 48000 -b:a 128k -ac 2 -ma
 
 `-c:a aac -ar 48000 -b:a 128k -ac 2` Convert the audio track into aac as many MKV files have audio codecs that are not supported in the browser
 
-`-map 0:0` **SECOND MAP** Select the video track
+`-map 0:0` **SECOND MAP** - Select the video track
 
 `-hls_time 5 -hls_list_size 0` 5 second long HLS segments
 
