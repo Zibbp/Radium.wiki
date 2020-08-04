@@ -9,5 +9,5 @@ HLS works by splitting a video in segments, normally 3-5 seconds long. Those seg
 
 **Generating HLS Media**
 
-* [RTMP to HLS (streaming)](https://github.com/Zibbp/Radium/wiki/RTMP-to-HLS)
+* [RTMP to HLS (streaming with VOD)](https://github.com/Zibbp/Radium/wiki/RTMP-to-HLS)
 * [Video to HLS (ffmpeg - video playback)](https://github.com/Zibbp/Radium/wiki/Video-to-HLS)
