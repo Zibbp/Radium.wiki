@@ -40,3 +40,10 @@ ffmpeg -i INPUT.mkv -s 1920x1080 -map 0:1 -c:a aac -ar 48000 -b:a 128k -ac 2 -ma
 
 This can take awhile depending on the file and your CPU, if you would like stream the MKV file instead of converting it, checkout the [RTMP to HLS](https://github.com/Zibbp/Radium/wiki/RTMP-to-HLS) page.
 
+### Hosting the HLS media
+HLS uses HTTP meaning that it needs to be served over a web server. Below are some example.
+1. If you already have the [RTMP to HLS](https://github.com/Zibbp/Radium/wiki/RTMP-to-HLS) container running, an environment variable can be passed through allowing you to serve static files by transferring the files to the directory (information can be found on the rtmp to hls page).
+2. Use an existing http server (nginx, apache, etc) or launch a container then transfer the HLS files to the http server to be served.
+3. Use [Caddy](https://caddyserver.com/)
+
+# **It is strongly suggested to use https when serving your HLS media**
