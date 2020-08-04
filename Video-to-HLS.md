@@ -12,7 +12,7 @@ First we need to find the audio and video tracks in our MKV, this can be accompl
 ```bash
 ffprobe -hide_banner FILE.mkv
 ```
-The command will spit out all the tracks in the MKV file. Locate the audio and video tracks, find their numbers., and note them.
+The command will spit out all the tracks in the MKV file. Locate the audio and video tracks, find their numbers, and note them.
 ![ffprobe](https://i.imgur.com/UyUFFTy.png)
 
 Now that the audio and video tracks are known, we can convert to HLS.
