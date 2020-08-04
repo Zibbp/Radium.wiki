@@ -1,6 +1,6 @@
 **Utilizing ffmpeg, any video file and be converted into HLS media.**
 
-Q: *Why use ffmpeg and convert HLS and not stream?*
+Q: *Why use ffmpeg and convert to HLS when you can just stream?*
 
 A: Higher quality, subtitle support, no need to setup the streaming container. 
 
