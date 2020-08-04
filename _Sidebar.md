@@ -4,7 +4,7 @@
 
 ## [HLS](https://github.com/Zibbp/Radium/wiki/HLS)
 * [RTMP to HLS](https://github.com/Zibbp/Radium/wiki/RTMP-to-HLS)
-* Video to HLS
+* [Video to HLS](https://github.com/Zibbp/Radium/wiki/Video-to-HLS)
 
 ## [Chat](https://github.com/Zibbp/Radium/wiki/Chat)
 * [Commands](https://github.com/Zibbp/Radium/wiki/Chat-Commands)
