@@ -1,1 +1,1 @@
-chat
+[commands](https://github.com/Zibbp/Radium/wiki/Chat-Commands)
