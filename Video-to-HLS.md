@@ -1,4 +1,4 @@
-**Utilizing ffmpeg, any video file and be converted into HLS media.**
+## Utilizing ffmpeg, any video file and be converted into HLS media.
 
 Q: *Why use ffmpeg and convert to HLS when you can just stream?*
 
