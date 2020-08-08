@@ -10,4 +10,5 @@
 * [Commands](https://github.com/Zibbp/Radium/wiki/Chat-Commands)
 
 ## [Advanced Usage](https://github.com/Zibbp/Radium/wiki/Advanced-Usage)
-* Custom emotes
+* [Subtitles](https://github.com/Zibbp/Radium/wiki/Subtitles)
+* Custom Emotes
