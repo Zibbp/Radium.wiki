@@ -17,6 +17,6 @@ In the *Advanced Controls* section below the player, enter the url to your desir
 
 2. Place the subtitles in the specified directory 
 
-3. Access your subtitles at `https://website.com/subtitles/SUBS.vtt`
+3. Access your subtitles at `https://radium.website.com/subtitles/SUBS.vtt`
 
 4. Set url under *Advanced Controls*
