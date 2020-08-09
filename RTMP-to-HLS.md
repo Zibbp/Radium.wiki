@@ -30,7 +30,9 @@ An environment variable can be added to expose a directory in the container allo
 The path of the static directory is
 ```
 http://IP:7080/static/MYFILE
+
 If using a reverse proxy
+
 https://media.website.com/static/MYFILE
 ```
 
@@ -47,7 +49,9 @@ Stream Key: secret123
 After starting a stream the HLS output can be found at
 ```bash
 http://IP:7080/hls/STREAMKEY.m3u8
+
 If using a reverse proxy
+
 https://media.website.com/hls/STREAMKEY.m3u8
 ```
 
