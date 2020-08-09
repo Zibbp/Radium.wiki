@@ -30,8 +30,8 @@ An environment variable can be added to expose a directory in the container allo
 The path of the static directory is
 ```
 http://IP:7080/static/MYFILE
-or
-https://radium.website.com/static/MYFILE
+If using a reverse proxy
+https://media.website.com/static/MYFILE
 ```
 
 ### Usage
@@ -47,8 +47,8 @@ Stream Key: secret123
 After starting a stream the HLS output can be found at
 ```bash
 http://IP:7080/hls/STREAMKEY.m3u8
-or
-https://radium.website.com/hls/STREAMKEY.m3u8
+If using a reverse proxy
+https://media.website.com/hls/STREAMKEY.m3u8
 ```
 
 # It is strongly suggested to put the HTTP server (port 7080) behind a reverse proxy with SSL so your HLS media is served securely.
