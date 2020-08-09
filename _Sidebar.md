@@ -11,4 +11,4 @@
 
 ## [Advanced Usage](https://github.com/Zibbp/Radium/wiki/Advanced-Usage)
 * [Subtitles](https://github.com/Zibbp/Radium/wiki/Subtitles)
-* Custom Emotes
+* [Custom Emotes](https://github.com/Zibbp/Radium/wiki/Custom-Emotes)
