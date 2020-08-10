@@ -20,3 +20,5 @@ In the *Advanced Controls* section below the player, enter the url to your desir
 3. Access your subtitles at `https://radium.website.com/subtitles/SUBS.vtt`
 
 4. Set url under *Advanced Controls*
+
+*Note: Admin privileges are required to use advanced controls.*
