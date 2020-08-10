@@ -36,6 +36,8 @@ If using a reverse proxy
 https://media.website.com/static/MYFILE
 ```
 
+
+
 ### Usage
 
 Start by pushing a RTMP stream to the container using OBS, ffmpeg, etc.
@@ -54,6 +56,9 @@ If using a reverse proxy
 
 https://media.website.com/hls/STREAMKEY.m3u8
 ```
+
+The URL can then be entered as a [docker variable](https://github.com/Zibbp/Radium#hls) or within the [*Advanced Controls*](https://github.com/Zibbp/Radium/wiki/Changing-HLS-Stream) section below the player.
+
 
 # It is strongly suggested to put the HTTP server (port 7080) behind a reverse proxy with SSL so your HLS media is served securely.
 
