@@ -5,7 +5,7 @@ When using FFMPEG to convert and play media you may want to have subtitle suppor
 
 In the *Advanced Controls* section below the player, enter the url to your desired **VTT** subtitles.
 
-![Change Subtitles](https://i.imgur.com/ZEl74Y0.png)
+![Change Subtitles](https://i.imgur.com/HleClJx.png)
 
 **Don't have a place to host your VTT subtitles?**
 
