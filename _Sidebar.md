@@ -14,6 +14,7 @@
 * [Commands](https://github.com/Zibbp/Radium/wiki/Chat-Commands)
 
 ## [Advanced Usage](https://github.com/Zibbp/Radium/wiki/Advanced-Usage)
+* [Admin Authentication](https://github.com/Zibbp/Radium/wiki/Admin-Authentication)
 * [Changing HLS Stream](https://github.com/Zibbp/Radium/wiki/Changing-HLS-Stream)
 * [Subtitles](https://github.com/Zibbp/Radium/wiki/Subtitles)
 * [Custom Emotes](https://github.com/Zibbp/Radium/wiki/Custom-Emotes)
