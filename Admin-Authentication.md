@@ -12,6 +12,6 @@ If you did not specify an environment variable a random token will be logged to 
 ### 2. Using the token
 Admin authentication happens via a chat command, enter the following chat command with your token.
 ```bash
-/auth TOKEN
+/auth secret123
 ```
 After entering the `auth` command you will be notified whether the token was right or not. 
