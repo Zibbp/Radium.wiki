@@ -10,6 +10,9 @@ Below is an example script of converting an MKV file to HLS files. This script *
 Here is a link to the script in the above article but updated with improvements.
 * [https://gist.github.com/maitrungduc1410/9c640c61a7871390843af00ae1d8758e](https://gist.github.com/maitrungduc1410/9c640c61a7871390843af00ae1d8758e)
 
+The same user also made a Nvidia GPU version.
+* [https://gist.github.com/maitrungduc1410/1768ce3b369bf04a229ab043201c7197](https://gist.github.com/maitrungduc1410/1768ce3b369bf04a229ab043201c7197)
+
 First we need to find the audio and video tracks in our MKV, this can be accomplished using ffprobe.
 ```bash
 ffprobe -hide_banner FILE.mkv
