@@ -4,8 +4,10 @@ Q: *Why use ffmpeg and convert to HLS when you can just stream?*
 
 A: Higher quality, subtitle support, no need to setup the streaming container. 
 
-Below is an example script of converting an MKV file to HLS files. This script **only converts into the original video's resolution** and not lower qualities. If you would like to convert to more qualities, making use of the adaptive bitrate, I would suggest looking into this article and it's script.
+Below is an example script of converting an MKV file to HLS files. This script **only converts into the original video's resolution** and not lower qualities. If you would like to convert to more qualities, making use of the adaptive bitrate, I would suggest looking into this article.
 * [https://docs.peer5.com/guides/production-ready-hls-vod/](https://docs.peer5.com/guides/production-ready-hls-vod/)
+
+Here is a link to the script in the above article but updated with improvements.
 * [https://gist.github.com/maitrungduc1410/9c640c61a7871390843af00ae1d8758e](https://gist.github.com/maitrungduc1410/9c640c61a7871390843af00ae1d8758e)
 
 First we need to find the audio and video tracks in our MKV, this can be accomplished using ffprobe.
