@@ -18,3 +18,7 @@
 * [Changing HLS Stream](https://github.com/Zibbp/Radium/wiki/Changing-HLS-Stream)
 * [Subtitles](https://github.com/Zibbp/Radium/wiki/Subtitles)
 * [Custom Emotes](https://github.com/Zibbp/Radium/wiki/Custom-Emotes)
+
+***
+
+* [Ansible Deployment](https://github.com/Zibbp/Radium/wiki/Ansible-Deployment)
