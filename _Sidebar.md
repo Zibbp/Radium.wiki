@@ -17,6 +17,7 @@
 * [Admin Authentication](https://github.com/Zibbp/Radium/wiki/Admin-Authentication)
 * [Changing HLS Stream](https://github.com/Zibbp/Radium/wiki/Changing-HLS-Stream)
 * [Subtitles](https://github.com/Zibbp/Radium/wiki/Subtitles)
+* [Now Playing - OMDb API](https://github.com/Zibbp/Radium/wiki/Now-Playing---OMDb-API)
 * [Custom Emotes](https://github.com/Zibbp/Radium/wiki/Custom-Emotes)
 
 ***
