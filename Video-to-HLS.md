@@ -24,6 +24,10 @@ Now that the audio and video tracks are known, we can convert to HLS.
 ```bash
 ffmpeg -i INPUT.mkv -s 1920x1080 -map 0:1 -c:a aac -ar 48000 -b:a 128k -ac 2 -map 0:0 -hls_time 5 -hls_list_size 0 -f hls OUTPUT_DIR/output.m3u8  
 ```
+or nvidia cuda accelerated
+```bash
+ffmpeg -hwaccel cuda -i INPUT.mkv -s 1920x1080 -map 0:1 -c:a aac -ar 48000 -b:a 128k -ac 2 -map 0:0 -c:v h264_nvenc -hls_time 5 -hls_list_size 0 -f hls OUTPUT_DIR/output.m3u8
+```
 **Breakdown**
 
 `-i INPUT.mkv` Input MKV file
