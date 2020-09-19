@@ -8,6 +8,10 @@
 
 ***
 
+* [Encrypted RTMP to HLS](https://github.com/Zibbp/Radium/wiki/Encrypted-RTMP-to-HLS)
+
+***
+
 * [Hosting HLS Media](https://github.com/Zibbp/Radium/wiki/Hosting-HLS-Media)
 
 ## [Chat](https://github.com/Zibbp/Radium/wiki/Chat)
