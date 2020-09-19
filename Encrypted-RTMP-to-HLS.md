@@ -15,12 +15,12 @@ docker run -d --name=rtmp-hls -p 1935:1935 -p 7080:7080 -v /mnt/static:/www/stat
 
 ### Breakdown
 
-Expose the static directory (the keys generated in here)
+Expose the static directory (the keys are generated in here and can house your own HLS media)
 ```bash
 -v /mnt/static:/www/static
 ```
 
-URL of the NGINX server (to tell clients where the encryption key is)
+URL of the NGINX server (This url is put in the .m3u8 file telling clients where the encryption keys are)
 ```bash
 -e URL=https://cdn.example.com
 ```
