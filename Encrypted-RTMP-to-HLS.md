@@ -32,7 +32,7 @@ URL of your Radium instance (used for CORS, only this URL will have permission t
 
 ### How do I know it's working?
 
-Load the HLS stream in your radium instance and it should play. Once playing, visit the network tab and copy the url of one of the .ts files and paste it in a new tab to download the file.
+Load the HLS stream in your radium instance and it should play. Once playing, open the dev tools and visit the network tab and copy the url of one of the .ts files and paste it in a new tab to download the file.
 
 ![.ts file](https://i.imgur.com/UvgBNA5.png)
 
