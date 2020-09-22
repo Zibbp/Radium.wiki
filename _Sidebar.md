@@ -14,6 +14,9 @@
 
 * [Hosting HLS Media](https://github.com/Zibbp/Radium/wiki/Hosting-HLS-Media)
 
+## [Protect]()
+* [Radium Protect](https://github.com/Zibbp/Radium/wiki/Radium-Protect)
+
 ## [Chat](https://github.com/Zibbp/Radium/wiki/Chat)
 * [Commands](https://github.com/Zibbp/Radium/wiki/Chat-Commands)
 
