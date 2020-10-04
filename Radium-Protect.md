@@ -27,8 +27,3 @@ Downsides:
 * More setup (requires additional environment variables and possibly another container)
 * Only streams served by Protect can be viewed while in Protect mode (http headers are sent on each request which other sources will reject)
 
-***
-
-Protect comes with a dashboard to view stream stats and add / remove users. Below is a work in progress picture of the dashboard.
-
-![Protect Dashboard](https://i.imgur.com/uTH87Ak.png)
