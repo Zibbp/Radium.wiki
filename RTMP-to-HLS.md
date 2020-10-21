@@ -23,17 +23,17 @@ docker run -d --name=rtmp-hls -p 1935:1935 -p 7080:7080 zibbp/nginx-rtmp-hls:lat
 
 ***OPTIONAL***
 
-An environment variable can be added to expose a directory in the container allowing static content to be server such as when using [FFMPEG](https://github.com/Zibbp/Nginx-RTMP-HLS) to create HLS media.
+An environment variable can be added to expose a directory in the container allowing an hls stream to be served by the container such as when using [FFMPEG](https://github.com/Zibbp/Nginx-RTMP-HLS) to create HLS media.
 ```bash
 -v /my/dir:/www/static
 ```
 The path of the static directory is
 ```
-http://IP:7080/static/MYFILE
+http://IP:7080/static/FILENAME.m3u8
 
 If using a reverse proxy
 
-https://media.website.com/static/MYFILE
+https://media.website.com/static/FILENAME.m3u8
 ```
 
 
