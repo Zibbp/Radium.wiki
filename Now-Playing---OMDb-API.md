@@ -4,6 +4,8 @@ With release [v1.1.11](https://github.com/Zibbp/Radium/releases/tag/v1.1.11) a "
 
 ![Now Playing](https://i.ibb.co/rFpT11y/ZUgs-Snbu6-O.gif)
 
+![Now Playing Full Preview](https://i.ibb.co/FmN3vLJ/KD6alz-HMZm-1.gif)
+
 By default, some filler information is displayed but an admin can set a TV Show or a Movie below the player in the advanced controls section.
 
 ## API
