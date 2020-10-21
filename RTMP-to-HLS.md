@@ -27,6 +27,7 @@ An environment variable can be added to expose a directory in the container allo
 ```bash
 -v /my/dir:/www/static
 ```
+Once the container it deployed, upload your HLS files to that mounted directory and access them using the URL below.
 The path of the static directory is
 ```
 http://IP:7080/static/FILENAME.m3u8
