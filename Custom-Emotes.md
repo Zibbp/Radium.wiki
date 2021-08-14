@@ -25,3 +25,6 @@ If you're looking for some emotes to add, check out these two websites.
 [https://betterttv.com/emotes/top](https://betterttv.com/emotes/top)
 
 *Make sure to download the smallest version of the emote.*
+
+Here is a script that downloads all BTTV emotes from a Twitch channel.
+[https://gist.github.com/Zibbp/11cd8fd93b90e3a8df57503b9903d17a](https://gist.github.com/Zibbp/11cd8fd93b90e3a8df57503b9903d17a)
